@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catopia</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a href="#" class="navbar-brand" >🐾 Catopia</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="breeds.html" class="nav-link">Breeds</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="care.html" class="nav-link">Care</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="quiz.html" class="nav-link">Quiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                    </li>
+                </ul>
+            </div>
+                 <div class="search-box">
+    <button class="btn" id="searchBtn">⌕</button>
+
+    <input type="text" id="searchInput" placeholder="Search...">
+</div>
+        </div>        
+    </nav>
+    <section class="hero"> <div class="container">
+         <div class="hero-text"> 
+            <p class="hero-title">Life is better with cats</p> 
+            <p class="hero-subtitle">Discover,learn and fall in love with the world of cats ♡ </p>
+            <div class="hero-buttons">
+                <a href="breeds.html" class="hero-btn">Explore Cats</a>
+                <a href="care.html" class="hero-btn">Cat Care</a>
+        </div> 
+    </div>
+</section>
+<section class="popular-breeds">
+    <div class="container">
+        <h2 class="section-title">🐾 Popular Cat Breeds</h2>
+        <span class="section-subtitle">Explore diffrent breeds and find your perfect compination</span>
+    </div>
+    <div class="breed-cards">
+        <div class="breed-card">
+            <img src="persian.jpeg" alt="persian cat">
+            <div class="breed-info">
+            <h3 class="breed-name">Persian</h3>
+            <p class="breed-describtion">Calm, Gentle, and Affectionate</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    <div class="breed-card">
+            <img src="siamese.jpeg" alt="siamese cat">
+            <div class="breed-info">
+            <h3 class="breed-name">Siamese</h3>
+            <p class="breed-describtion">Smart, Social,and Playful</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    <div class="breed-card">
+            <img src="british.jpeg" alt="british cat">
+            <div class="breed-info">
+            <h3 class="breed-name">British Shorthair</h3>
+            <p class="breed-describtion">Quiet,Independent, Easygoing</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    <div class="breed-card">
+            <img src="maine.jpeg" alt="maine coon">
+            <div class="breed-info">
+            <h3 class="breed-name">Maine Coon</h3>
+            <p class="breed-describtion">Large, Friendly, and Playful</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    <div class="breed-card">
+            <img src="bengal.jpeg" alt="bengal cat">
+            <div class="breed-info">
+            <h3 class="breed-name">Bengal</h3>
+            <p class="breed-describtion">Active, Energetic, and Affectionate</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    <div class="breed-card">
+            <img src="ragdoll.jpeg" alt="ragdoll cat">
+            <div class="breed-info">
+            <h3 class="breed-name">Ragdoll</h3>
+            <p class="breed-describtion">Docile, Gentle, and Relaxed</p>
+            <a href="breeds.html" class="breed-btn">Read more</a>
+        </div>
+    </div>
+    </div>
+</section>
+<section class="cat-care">
+    <div class="container">
+        <h2 class="care-title">Cat care</h2>
+        <span class="care-subtitle">Essential care tips to keep your cat happy and healthy.</span>
+    </div>
+    <div class="care-cards">
+        <div class="care-card">
+            <img src="feeding.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="feeding">
+            <h3 class="care-name">Feeding</h3>
+            <p class="care-description">Give your cat healthy and balanced meals.</p>
+        </div>
+        <div class="care-card">
+            <img src="hydration.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="hydration">
+            <h3 class="care-name">Hydration</h3>
+            <p class="care-description">Ensure your cat has access to fresh water at all times.</p>
+        </div>
+        <div class="care-card">
+            <img src="grooming.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="grooming">
+            <h3 class="care-name">Grooming</h3>
+            <p class="care-description">Regular grooming helps keep your cat clean and healthy.</p>
+        </div>
+        <div class="care-card">
+            <img src="exercise.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="exercise">
+            <h3 class="care-name">Exercise</h3>
+            <p class="care-description">Provide your cat with regular playtime and mental stimulation.</p>
+        </div>
+        <div class="care-card">
+            <img src="vet care.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="vet care">
+            <h3 class="care-name">Vet Care</h3>
+            <p class="care-description">Regular veterinary check-ups are essential for your cat's health.</p>
+        </div>
+        <div class="care-card">
+            <img src="safe environment.png" class="rounded-circle care-icon" style="width: 50px; height:50px;" alt="safe environment">
+            <h3 class="care-name">Safe Environment</h3>
+            <p class="care-description">Creat a safe and stimulating environment for your cat.</p>
+        </div>
+    </div>
+</section>
+<section class="cat-gallery">
+    <div class="container">
+        <h1 class="gallery-title">🐾Cat Gallery</h1>
+        <span class="gallery-subtitle"> Explore our beautiful collection of cats
+                    and discover their unique personalities.</span>
+                    <button class="gallery-btn" id="viewGallery">View Gallery</button>
+    </div>
+    <div class="gallery-images">
+        <img src="cat1.jpeg" alt="cat1">
+        <img src="cat2.jpeg" alt="cat2">
+        <img src="cat3.jpeg" alt="cat3">
+        <img src="cat4.jpeg" alt="cat4">
+        <img src="cat5.jpeg" alt="cat5">
+        <img src="cat6.jpeg" alt="cat6">
+    </div>
+</section>
+<div class="gallery-model" id="galleryModel">
+    <button class="close-gallery" id="closeGallery">&times;</button>
+    <button class="prev-gallery" id="prevGallery">&#10094;</button>
+    <img id="lareImage" src="" alt="cat">
+    <button class="next-gallery" id="nextGallery">&#10095;</button>
+</div>
+<section class="cat-products">
+
+    <div class="products-header">
+
+        <h2 class="products-title">
+            🐾 Our Products 🐾
+        </h2>
+
+        <p class="subtitle">
+            Quality products for a healthier, happier cat
+        </p>
+
+        <div class="title-line">
+            <span></span>
+            ♥
+            <span></span>
+        </div>
+
+    </div>
+
+
+    <!-- Categories -->
+
+    <div class="product-categories">
+
+        <div class="category">
+            <div class="category-icon">🍚</div>
+            <h3>Food</h3>
+        </div>
+
+        <div class="category">
+            <div class="category-icon">🛏️</div>
+            <h3>Beds</h3>
+        </div>
+
+        <div class="category">
+            <div class="category-icon">🐟</div>
+            <h3>Toys</h3>
+        </div>
+
+        <div class="category">
+            <div class="category-icon">🐾</div>
+            <h3>Accessories</h3>
+        </div>
+
+        <div class="category">
+            <div class="category-icon">🪮</div>
+            <h3>Grooming</h3>
+        </div>
+
+    </div>
+
+
+    <!-- Products -->
+
+    <div class="product-cards">
+
+
+        <!-- Product 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                <span class="new-badge">New</span>
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product1.jpeg" alt="Cat Tower">
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">BEDS</span>
+
+                <h3>Cat Tower</h3>
+
+                <p class="price">$200</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product2.jpeg" alt="Cat Backpack">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">ACCESSORIES</span>
+
+                <h3>Cat Backpack</h3>
+
+                <p class="price">$100</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product3.jpeg" alt="Cat Litter Box">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">HYGIENE</span>
+
+                <h3>Cat Litter Box</h3>
+
+                <p class="price">$80</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product4.jpeg" alt="Automatic Feeder">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">FOOD</span>
+
+                <h3>Automatic Feeder</h3>
+
+                <p class="price">$70</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 5 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product5.jpeg" alt="Grooming Brush">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">GROOMING</span>
+
+                <h3>Grooming Brush</h3>
+
+                <p class="price">$25</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 6 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product6.jpeg" alt="Paw Balm">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">CARE</span>
+
+                <h3>Cat Paw Balm</h3>
+
+                <p class="price">$40</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 7 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product7.jpeg" alt="Cat Toothpaste">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">CARE</span>
+
+                <h3>Cat Toothpaste</h3>
+
+                <p class="price">$12</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 8 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product8.jpeg" alt="Cat Dry Food">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">FOOD</span>
+
+                <h3>Cat Dry Food</h3>
+
+                <p class="price">$45</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 9 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product9.jpeg" alt="Cat Harness and Leash">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">ACCESSORIES</span>
+
+                <h3>Cat Harness & Leash</h3>
+
+                <p class="price">$28</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 10 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product10.jpeg" alt="Cat Collar">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">ACCESSORIES</span>
+
+                <h3>Cat Collar</h3>
+
+                <p class="price">$12</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 11 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product11.jpeg" alt="Waterless Shampoo">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">GROOMING</span>
+
+                <h3>Waterless Shampoo</h3>
+
+                <p class="price">$35</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Product 12 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="heart-btn">♡</button>
+
+                <img src="product12.jpeg" alt="Cat Hygiene Litter">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">HYGIENE</span>
+
+                <h3>Cat Hygiene Litter</h3>
+
+                <p class="price">$20</p>
+
+                <a href="shop.html" class="product-btn">
+                    🛒 Add to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+<section class="contact-section">
+    <div class="contact-container">
+        <div class="contact-left">
+
+            <span class="contact-small-title">🐾 Let's Talk</span>
+            <h2>We'd Love To<span>Hear From You!</span></h2>
+            <p>Have a question about cats, our products,or just want to say hello?Send us a message and let's talk!</p>
+            <div class="cat-message">
+                <span>🐱</span>
+                <div>
+                    <strong>Catopia says...</strong>
+                    <p>
+                        Every cat lover has a story.
+                        What's yours?
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h3>Send us a message 💌</h3>
+            <form>
+                <div class="input-group">
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Your Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Write your message..."></textarea>
+                </div>
+                <button type="submit" class="send-btn">
+                    Send Message
+                    <span>→</span>
+                </button>
+            </form>
+        </div>
+    </div>
+    <div class="contact-details">
+        <div class="contact-detail">
+            <div class="detail-icon">✉</div>
+            <div>
+                <span>Email</span>
+                <p>catopia@gmail.com</p>
+            </div>
+
+        </div>
+        <div class="contact-detail">
+            <div class="detail-icon">☎</div>
+            <div>
+                <span>Phone</span>
+                <p>+20 1227853287</p>
+            </div>
+        </div>
+        <div class="contact-detail">
+            <div class="detail-icon">⌖</div>
+            <div>
+                <span>Location</span>
+                <p>Alexandria, Egypt</p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                🐾 Catopia
+            </a>
+
+            <p>
+                A little corner of the internet
+                made for every cat lover. ♡
+            </p>
+
+        </div>
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="care.html">Cat Care</a>
+            <a href="gallery.html">Gallery</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Discover</h3>
+
+            <a href="quiz.html">Cat Quiz</a>
+            <a href="shop.html">Shop</a>
+            <a href="#">Contact</a>
+            <a href="#">About Us</a>
+
+        </div>
+        <div class="footer-column social-column">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="TikTok">♪</a>
+
+            </div>
+
+            <p>
+                Stay pawsitive! 🐾
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 <strong>Catopia</strong> — Made for cat lovers ♡ .
+        </p>
+
+        <span>
+            Meow & Enjoy 🐱
+        </span>
+
+    </div>
+
+</footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

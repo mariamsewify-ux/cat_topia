@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style6.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a href="#" class="navbar-brand" >🐾 Catopia</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="breeds.html" class="nav-link">Breeds</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="care.html" class="nav-link">Care</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="quiz.html" class="nav-link">Quiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                    </li>
+                </ul>
+            </div>
+                 <div class="search-box">
+    <button class="btn" id="searchBtn">⌕</button>
+
+    <input type="text" id="searchInput" placeholder="Search...">
+</div>
+        </div>        
+    </nav>
+    <section class="quiz-section">
+
+    <!-- Quiz Header -->
+    <div class="quiz-header">
+
+        <span class="quiz-small-title">
+            🐾 CATOPIA QUIZ 🐾
+        </span>
+
+        <h1>How Well Do You Know Cats?</h1>
+
+        <p>
+            Test your cat knowledge and discover how much you really know!
+        </p>
+
+        <!-- Heart + Lines -->
+        <div class="title-line">
+            <span></span>
+            ♥
+            <span></span>
+        </div>
+
+    </div>
+
+
+    <!-- Quiz Box -->
+    <div class="quiz-box" id="quizBox">
+
+        <!-- Top -->
+        <div class="quiz-top">
+
+            <span id="questionNumber">
+                🐾 Question 1 of 5
+            </span>
+
+            <span id="score">
+                Score: 0 ☆
+            </span>
+
+        </div>
+
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+
+        <!-- Question -->
+        <h2 id="question"></h2>
+
+
+        <!-- Answers -->
+        <div class="answers" id="answers"></div>
+
+
+        <!-- Next Button -->
+        <button
+            class="next-btn"
+            id="nextBtn"
+            disabled>
+            Next Question →
+        </button>
+
+    </div>
+
+
+    <!-- Result Box -->
+    <div class="result-box" id="resultBox">
+
+        <div class="result-icon">
+            🐱
+        </div>
+
+        <h2>Quiz Completed!</h2>
+
+        <p id="resultText"></p>
+
+        <p id="resultMessage"></p>
+
+        <button
+            class="restart-btn"
+            id="restartBtn">
+            Try Again 🔄
+        </button>
+
+    </div>
+
+</section>
+<section class="contact-section">
+    <div class="contact-container">
+        <div class="contact-left">
+
+            <span class="contact-small-title">🐾 Let's Talk</span>
+            <h2>We'd Love To<span>Hear From You!</span></h2>
+            <p>Have a question about cats, our products,or just want to say hello?Send us a message and let's talk!</p>
+            <div class="cat-message">
+                <span>🐱</span>
+                <div>
+                    <strong>Catopia says...</strong>
+                    <p>
+                        Every cat lover has a story.
+                        What's yours?
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h3>Send us a message 💌</h3>
+            <form>
+                <div class="input-group">
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Your Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Write your message..."></textarea>
+                </div>
+                <button type="submit" class="send-btn">
+                    Send Message
+                    <span>→</span>
+                </button>
+            </form>
+        </div>
+    </div>
+    <div class="contact-details">
+        <div class="contact-detail">
+            <div class="detail-icon">✉</div>
+            <div>
+                <span>Email</span>
+                <p>catopia@gmail.com</p>
+            </div>
+
+        </div>
+        <div class="contact-detail">
+            <div class="detail-icon">☎</div>
+            <div>
+                <span>Phone</span>
+                <p>+20 1227853287</p>
+            </div>
+        </div>
+        <div class="contact-detail">
+            <div class="detail-icon">⌖</div>
+            <div>
+                <span>Location</span>
+                <p>Alexandria, Egypt</p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                🐾 Catopia
+            </a>
+
+            <p>
+                A little corner of the internet
+                made for every cat lover. ♡
+            </p>
+
+        </div>
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="care.html">Cat Care</a>
+            <a href="gallery.html">Gallery</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Discover</h3>
+
+            <a href="quiz.html">Cat Quiz</a>
+            <a href="shop.html">Shop</a>
+            <a href="#">Contact</a>
+            <a href="#">About Us</a>
+
+        </div>
+        <div class="footer-column social-column">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="TikTok">♪</a>
+
+            </div>
+
+            <p>
+                Stay pawsitive! 🐾
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 <strong>Catopia</strong> — Made for cat lovers ♡ .
+        </p>
+
+        <span>
+            Meow & Enjoy 🐱
+        </span>
+
+    </div>
+
+</footer>
+    <script src="script6.js"></script>
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
